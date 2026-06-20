@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <nav>
+        <div class="navList">
+            <div><a href="#userInfo" class="navMenu">
+                    HOME
+                </a></div>
+            <div><a href="#projects" class="navMenu">
+                    Projects
+                </a></div>
+            <div><a href="#contactForm" class="navMenu">
+                    Contact Form
+                </a></div>
+            <div><a href="" class="navMenu">
+                    Personal Info
+                </a></div>
+            <div class="socialIcons">
+                <a href="" class="navMenu"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="" class="navMenu"><i class="fa-brands fa-square-github"></i></a>
+                <a href="" class="navMenu"><i class="fa-brands fa-square-facebook"></i></a>
+                <a href="" class="navMenu"><i class="fa-brands fa-square-instagram"></i></a>
+            </div>
+        </div>
+    </nav>
+    <div id="IAMTOP"></div>
+    <section id="userInfo">
+        <div class="userInform">
+            <div class="leftDiv">
+                <h1 class="textShadowDemo">Shourya Dubey</h1>
+                <p>
+                    Hello! I'm <strong>Shourya Dubey</strong>, a 3rd-year Information Technology diploma student with a
+                    passion for web development and Java programming. I enjoy creating responsive websites, learning new
+                    technologies, and solving real-world problems through code. I'm currently improving my skills in
+                    HTML, CSS, JavaScript, React, and Java while building projects to strengthen my development
+                    experience.
+                </p>
+                <button class="btn">View My Projects</button>
+            </div>
+            <div class="rightDiv">
+                <img src="./pro.webp" />
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="projects">
+        <h1>My Projects</h1>
+        <div class="projectsContainer">
+            <div class="project">
+                <img src="./project1.jpeg" alt="calculater"height="150px"width="300px" />
+                <h2>Project title</h2>
+                <p>A calculator app made using css,js,html</p>
+                <button>Live Demo</button>
+                <button>source code</button>
+            </div>
+            <div class="project">
+                <img src="./project.png" alt="Weather App"height="150px"width="300px">
+
+                <h2>Weather Application</h2>
+                <p>
+                 weather application made using HTML,CSS,JavaScript.                   
+                </p>
+                <button>Live Demo</button>
+                <button>Source Code</button>
+            </div>
+            <div class="project">
+                <img src="./task.jfif" alt="Task manager"height="150px"width="300px" />
+                <h2>Project title</h2>
+                <p>It manages tasks made using HTML,CSS,JavaScript</p>
+                <button>Live Demo</button>
+                <button>source code</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="contactForm" class="contForm">
+        <h2>Contact Me</h2>
+        <form onsubmit="" method="post" class="contactForm">
+            <input type="text" id="userName" name="userName" placeholder="Enter your Name" required />
+            <br />
+            <input type="email" id="userEmail" name="userEmail" placeholder="Email@.com" />
+            <br />
+
+            <textarea rows="10" cols="30" id="message">Your message</textarea>
+            <br />
+            <input type="radio" name="connectMe" value="Phone"><label>Connect via Phone</label>
+            <input type="radio" name="connectMe" value="Email"><label>Connect via Email</label>
+            <br />
+            <input type="submit" class="btn" />
+        </form>
+    </section>
+
+    <section>
+        <div>
+            <section class="personalInfo">
+                <h2>Personal Information</h2>
+
+                <p><strong>Name:</strong> Shourya P. Dubey</p>
+                <p><strong>Email:</strong> shourya@gmail.com</p>
+                <p><strong>Location:</strong> Pune, Maharashtra</p>
+            </section>
+        </div>
+    </section>
+
+    <footer style="padding: 30px; text-align: center; font-size: 20px;">
+        By Shourya Dubey
+    </footer>
+
+    <div class="topArrow">
+        <a href="#IAMTOP" class="navMenu">
+            <i class="fa-solid fa-angle-up"></i>
+        </a>
+    </div>
+
+</body>
+
+</html>

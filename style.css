@@ -1,0 +1,171 @@
+    *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+body{
+    background-image:url(https://images.rawpixel.com/image_800/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI0LTEwL3RwNTQ4LXN1LWJnLTA0LTAwMi12LmpwZw.jpg);
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+    color:white;
+
+      padding-top:70px;
+}
+
+
+
+nav{
+    background:#111;
+    padding:15px;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:1000;
+}
+
+.navList{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.navList div{
+    display:flex;
+    gap:20px;
+}
+
+.navMenu{
+    color:white;
+    text-decoration:none;
+}
+
+.navMenu:hover{
+    color:skyblue;
+}
+
+.userInform{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding:50px;
+}
+
+.leftDiv{
+    width:50%;
+}
+
+.leftDiv h1{
+    font-size:45px;
+    margin-bottom:15px;
+}
+
+.leftDiv p{
+    margin-bottom:20px;
+}
+
+.rightDiv img{
+    width:300px;
+    height: 300px;
+    border-radius:50%;
+    
+}
+
+.btn{
+    padding:10px 20px;
+    background:skyblue;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.projectsContainer{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    padding:30px;
+}
+
+.project{
+    width:280px;
+    background:white;
+    color:black;
+    text-align:center;
+    border-radius:10px;
+    padding:15px;
+}
+
+.project img{
+    width:100%;
+    border-radius:10px;
+}
+
+.project button{
+    margin:5px;
+    padding:8px 15px;
+}
+
+.contForm{
+    text-align:center;
+    padding:40px;
+}
+
+.contactForm{
+    width:400px;
+    margin:auto;
+}
+
+.contactForm input,
+.contactForm textarea{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+}
+
+.personalInfo{
+    text-align:center;
+    padding:30px;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#111;
+}
+
+.topArrow{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    background:skyblue;
+    padding:10px;
+    border-radius:50%;
+}
+
+.topArrow a{
+    color:white;
+}
+
+@media(max-width:768px){
+    .userInform{
+        flex-direction:column;
+        text-align:center;
+    }
+    .leftDiv{
+        width:100%;
+    }
+    .contactForm{
+        width:90%;
+    }
+    .navList{
+        flex-direction:column;
+        gap:10px;
+    }
+}
